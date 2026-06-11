@@ -179,7 +179,7 @@ offers a clean user interface built with Streamlit. All 7 test cases passed succ
 ---
 
 ## 11. Developer Information
-- **Name:** Vishnu
+- **Name:** SHAIK MAHAMMAD RAFI
 - **Project:** AI Resume Analyzer  
 - **Duration:** 3-4 Weeks
 - **GitHub:** https://github.com/mahmmadrafi123/ai-resume-analyzer
