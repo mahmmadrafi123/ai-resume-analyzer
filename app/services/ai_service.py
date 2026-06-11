@@ -2,7 +2,7 @@ from groq import Groq
 import json
 
 # Groq API setup
-client = Groq(api_key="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")
+client = Groq(api_key="YOUR_API_KEY_HERE")
 
 def get_response(prompt):
     """Groq API call chestundi"""
