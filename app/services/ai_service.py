@@ -1,8 +1,9 @@
 from groq import Groq
 import json
+import streamlit as st
 
 # Groq API setup
-client = Groq(api_key="YOUR_API_KEY_HERE")
+client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 
 def get_response(prompt):
     """Groq API call chestundi"""
