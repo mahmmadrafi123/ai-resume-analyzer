@@ -38,7 +38,7 @@ This project solves these problems using Artificial Intelligence.
 | SQLite | Database |
 | PyPDF2/pdfplumber | PDF Parsing |
 | python-docx | DOCX Parsing |
-| Groq API (LLaMA 3.3) | AI Integration |
+| Groq API (GPT-OSS 120B) | AI Integration |
 | Git/GitHub | Version Control |
 
 ---
