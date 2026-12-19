@@ -1,5 +1,8 @@
 # 🤖 AI Resume Analyzer
 
+🚀 Live Demo:
+https://ai-resume-analyzer-rafi.streamlit.app/
+
 An AI-powered Resume Analyzer application built with Python and Streamlit.
 It analyzes resumes and provides intelligent feedback regarding resume quality,
 ATS compatibility, skill gaps, and interview preparation.
@@ -25,7 +28,7 @@ ATS compatibility, skill gaps, and interview preparation.
 - **SQLite** - Database
 - **PyPDF2 / pdfplumber** - PDF Parsing
 - **python-docx** - DOCX Parsing
-- **Groq API (LLaMA 3.3)** - AI Integration
+- **Groq API  (GPT-OSS 120B)** - AI Integration
 
 ---
 
